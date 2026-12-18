@@ -1,0 +1,436 @@
+*{
+	padding: 0px;
+	margin: 0px;
+	box-sizing: border-box;
+}
+
+body{
+	font-family: roboto;
+}
+.header{
+	display: flex;
+	justify-content: space-between;
+	position: absolute;
+	top: 10px;
+	left: 0px;
+	right: 0px;
+	padding: 0px 25px;
+
+}
+
+.menu div{
+	padding: 10px 0px;
+}
+
+.menu a{
+	padding: 10px;
+	font-size: 19px;
+	text-decoration: none;
+	color: black;	
+}
+
+.logo{
+	display: flex;
+	align-items: center;
+}
+
+.logo img{
+	width: 180px;
+}
+
+.menu{
+	display: flex;
+}
+
+.icons{
+	display: flex;
+}
+
+
+.icons a{
+	padding: 10px;
+	font-size: 19px;
+	text-decoration: none;
+	color: black;
+
+}
+
+/*.slider img{
+	width: 100%;
+	height: 550px;
+}
+*/
+.slider{
+	background-image: url('bg02.jpg');
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 550px;
+}
+
+.owl-carousel{
+
+}
+
+.welcome{
+	display: flex;
+	padding: 0px 25px;
+}
+
+.welimg{
+	width: 40%;
+	overflow: hidden;
+}
+
+.welimg img{
+	width: 100%;
+}
+
+.weltext{
+	width: 60%;
+	padding: 10px;
+}
+
+.weltext h1{
+	font-size: 35px;
+	-webkit-text-stroke: 0.5px #EAC914;
+font-family: "Rubik Wet Paint"
+}
+.weltext h1:nth-child(1){
+margin-bottom: 6px;
+}
+
+.weltext span{
+	font-size: 18px;
+}
+
+.weltext2 span{
+	display: flex;
+	flex-direction: column;
+	text-align: justify;
+}
+.weltext2{
+	margin: 10px 0px;
+}
+
+.welchoose span{
+	display: block;
+	margin-bottom: 4px;
+}
+.weltext > span{
+	font-size: 22px;
+	font-family: "Dancing Script";
+}
+
+.welchoose{
+	margin: 10px 0px;
+}
+
+.welchoose li{
+	margin-left: 15px;
+}
+
+
+.customsec{
+	padding: 0px 25px;
+	display: flex;
+	flex-wrap: wrap;
+	margin: 25px 0px;
+}
+
+.customsec div{
+	border: 1px solid black;
+	box-sizing: border-box;
+	width: 49%;
+	height: 240px;
+	margin: 1px;
+	overflow: hidden;
+	position: relative;
+}
+
+.customsec div span{
+	position: absolute;
+	left: 20px;
+	bottom: 20px;
+	font-size: 40px;
+	font-weight: bolder;
+	-webkit-text-stroke: 0.5px #EAC914;
+font-family: "Rubik Wet Paint";
+/*	font-family: "Dancing Script";*/
+
+}
+.customsec div:hover img{
+	transform: scale(1.1);
+}
+.customsec div img{
+	transition: all 0.4s;
+}
+.customsec div img{
+	width: 100%;
+}
+.man_process{
+	margin: 25px 0px;
+}
+.man_process h1{
+	font-size: 50px;
+	text-align: center;
+	margin: 10px 0px;
+	padding: 25px 0px;
+	-webkit-text-stroke: 0.5px #EAC914;
+font-family: "Rubik Wet Paint"
+}
+
+.man_process img{
+	width: 100%;
+}
+
+.man_process .process_name{
+	display: flex;
+	justify-content: space-around;
+	margin-right: 20px;
+
+}
+
+.man_process .process_name > div{
+	display: flex;
+	flex-direction: column;
+	transition: all 0.2s;
+	border-radius: 15px;
+}
+
+.man_process .process_name > div:hover{
+	background-color: black;
+	color: white;
+	transition: all 0.2s;
+}
+.man_process .process_name > div span:nth-child(1){
+text-align:  center;
+font-weight: bolder;
+font-size: 30px;
+padding: 12px 8px 8px 8px;
+	font-family: "Dancing Script";
+
+}
+
+.man_process .process_name > div span:nth-child(2){
+		font-size: 21px;
+	font-family: "Dancing Script";
+	padding: 8px 8px 5px 8px;
+	text-align: center;
+}
+.man_process .process_name > div:nth-child(1){
+width: 130px;
+
+}
+
+.man_process .process_name > div:nth-child(3){
+width: 130px;
+}
+
+.man_process .process_name > div:nth-child(6){
+width: 130px;
+}
+
+
+.div4{
+	background-image: url(div4.jpg);
+  min-height: 400px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0px 25px;
+	margin-bottom: 20px;
+}
+
+.div4 div{
+	background-color: #EAC914;
+	border-radius: 10px;
+	border: 2px solid black;
+	height: 160px;
+	margin: 6px;
+	cursor: default;
+}
+.div4 div:hover h3{
+color: #504d4d;
+transition: all 0.3s;
+}
+
+.div4 div h3{
+	text-align: center;
+	font-weight: bolder;
+	padding: 8px;
+}
+
+.div4 span{
+	display: block;
+	padding: 8px;
+	text-align: justify;
+}
+
+.div4 div h3 i{
+	font-size: 25px;
+	padding: 0px 5px;
+}
+
+
+.instareels{
+	display: flex;
+	justify-content: space-between;
+	padding: 10px 25px;
+margin-bottom: 25px;
+}
+
+.instareels div{
+	border: 1px solid black;
+	width: 295px;
+	height: 300px;
+	overflow: hidden;
+
+}
+
+.instareels div img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+}
+
+.instafollow h1{
+	font-size: 50px;
+		-webkit-text-stroke: 0.5px #EAC914;
+font-family: "Rubik Wet Paint";
+text-align: center;
+padding: 8px;
+}
+.instafollow h3{
+text-align: center;
+font-size: 30px;
+padding: 8px;
+margin-bottom: 10px;
+}
+.a,.b,.c,.d{
+	position: relative;
+}
+.a i,.b i,.c i,.d i{
+	position: absolute;
+	top: 40%;
+	left: 45%;
+	right: 45%;
+	color: #EAC914;
+	font-size: 45px;
+}
+.instabut{
+	text-align: center;
+	margin-bottom: 20px;
+
+}
+
+.instabut div{
+	padding: 10px;
+	background-color: #EAC914;
+	display: inline;
+	text-align: center;
+	border-radius: 5px;
+}
+
+.instabut div a{
+	text-decoration: none;
+	color: black;
+}
+
+.seclast{
+	display: flex;
+	padding: 10px 25px;
+
+}
+
+.qual{
+	width: 50%;
+	border: 1px solid black;
+
+}
+.qual div{
+	display: flex;
+	padding: 10px;
+	border: 1px solid black;
+	padding-left: 20px;
+}
+.qual p{
+	padding: 10px;
+}
+.qual i{
+	font-size: 35px;
+}
+.ques{
+	width: 50%;
+	border: 1px solid black;
+	
+	padding: 10px;
+}
+.ques h1{
+	text-align: center;
+}
+.ques p{
+	margin: 20px 0px;
+	text-align: center;
+}
+.ques a{
+	text-decoration: none;
+	color: black;
+	text-align: center;
+	background-color: #EAC914;
+	padding: 10px;
+	border-radius: 5px;
+}
+.ques div{
+	text-align: center;
+margin: 40px 0px;
+}
+
+.car{
+	padding: 0px 25px;
+	width: 100px;
+	height: 470px;
+	position: absolute !important;
+	top: 70px;
+	border: 1px solid black;
+}
+.item .itembody{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.item .itembody .itemtext{
+	border: 1px solid black;
+	margin-left: 80px;
+	text-align: center;
+	letter-spacing: 5px;
+}
+.item .itembody .itemtext div{
+	font-size: 65px;
+	font-weight: bolder;
+font-family: "Cal Sans";
+letter-spacing: 5px;
+}
+.item .itembody .itemtext div span{
+color: #EAC914;
+-webkit-text-stroke: 0.1px black;
+
+
+}
+.item .itembody .itemtext > span{
+	font-family: "Dancing Script";
+	font-weight: bolder;
+	font-size: 24px;
+}
+
+.item .itembody div:nth-child(2){
+	margin-top: 25px;
+	border: 1px solid black;
+	width: 400px;
+	height: 400px;
+}
+
